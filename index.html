@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hoang Duc Hanh – AI Engineer</title>
+<meta name="description" content="Portfolio of Hoang Duc Hanh, AI engineer. Computer vision and LLM-powered agentic systems: GenFinX, DMS-DETR++ for PPE detection, AI Builder.">
+<meta name="theme-color" content="#12263A">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+<canvas id="fx" aria-hidden="true"></canvas><div id="prog"></div><div class="det" aria-hidden="true"><span></span></div>
+<nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#stack">Tech stack</a><a href="#contact">Contact</a></nav>
+
+<header class="hero"><canvas id="bg" aria-hidden="true"></canvas>
+  <div class="frame"><span class="tag">ai_engineer 0.98</span><h1>Hoang Duc Hanh</h1></div>
+  <p class="lead">AI Engineer specializing in computer vision and LLM-powered agentic systems. <span>Python, LLM agents, object detection.</span></p>
+  <div class="cta"><a class="btn main" href="#projects">View projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</header>
+
+<section id="about" aria-labelledby="h-about">
+  <h2 id="h-about">About me</h2>
+  <div class="about"><figure class="photo"><span class="tag">person 0.99</span><img src="assets/images/hoang-duc-hanh.jpg" width="520" height="650" alt="Portrait of Hoang Duc Hanh smiling, wearing a light suit and blue tie"></figure>
+    <div>
+      <p>AI engineer in Ho Chi Minh City, specializing in computer vision and LLM-powered agentic systems.</p>
+      <p>I build image processing pipelines, RAG architectures and end-to-end data workflows, and I’ve led AI work from financial agents to no-code app generation.</p>
+    </div>
+    <dl>
+      <dt>Agentic systems</dt><dd>LangGraph, RAG, MCP</dd>
+      <dt>Computer vision</dt><dd>Detection, classification, segmentation</dd>
+      <dt>Production</dt><dd>FastAPI, Redis, DigitalOcean, AWS</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="experience" aria-labelledby="h-exp">
+  <h2 id="h-exp">Experience timeline</h2>
+  <ol class="tl">
+    <li><h3>AI Engineer, Digibird Co</h3><p class="when">06/2025 – 07/2026</p>
+      <p>Fundraising and growth: helped secure $250K in equity-free funding from Google for Startups by pitching an AI business model with live technical demos, and delivered prototypes, pitch decks and technical roadmaps.</p>
+      <p>AI and full-stack development: built and deployed Zalo Mini Apps with conversational agents for product discovery, shopping help and in-app checkout, plus workflows for inventory and transaction data. Integrated low-latency NLP and vision models into production.</p>
+      <ul class="chips"><li>Zalo Mini App</li><li>Conversational agents</li><li>NLP and vision</li></ul></li>
+    <li><h3>Data labeling, Trusting Social</h3><p class="when">06/2023 – 05/2025</p>
+      <p>Labeled over 100,000 samples for computer vision and text-to-speech tasks, built training and test datasets, and reported on quality and progress.</p>
+      <ul class="chips"><li>Computer vision</li><li>Text-to-speech</li><li>Datasets</li></ul></li>
+    <li><h3>HUTECH University</h3><p class="when">2022 – 2026</p>
+      <p>Information Technology. GPA: 3.34</p></li>
+  </ol>
+</section>
+
+<section id="projects" aria-labelledby="h-proj">
+  <h2 id="h-proj">Featured projects</h2>
+  <div class="grid">
+    <article class="proj"><span class="tag">multi_agent 0.96</span>
+      <h3>GenFinX: agentic financial intelligence platform</h3>
+      <p class="meta">AI Lead · 09/2025 – 06/2026</p>
+      <p>A multi-agent platform (Research, Analysis, Education) on LangGraph and FastAPI that cut a full stock evaluation from 45 minutes to under 30 seconds. Laravel-backed MCP servers give agents secure SQL and CRUD tools with sub-200ms retrieval, and a hybrid RAG pipeline on DigitalOcean Vector DB reaches 92%+ extraction accuracy on private PDF reports.</p>
+      <ul class="chips"><li>LangGraph</li><li>FastAPI</li><li>MCP</li><li>RAG</li><li>Redis</li></ul></article>
+    <article class="proj"><span class="tag">helmet 0.94</span>
+      <h3>PPE detection with DMS-DETR++</h3>
+      <p class="meta">Computer Vision Researcher · 01/2026 – 06/2026</p>
+      <p>An improved detector for industrial safety monitoring with hybrid conv–deformable attention, cross-scale fusion and density-aware query allocation, built for small, occluded and crowded objects. On SH17 it reaches 68.76% Macro F1 (+4.44%) and 68.13% mAP@0.5 (+4.13%) over the DMS-DETR baseline, with further gains on CHVG (+3.70 mAP) and SHEL5K (+3.28 mAP).</p>
+      <ul class="chips"><li>PyTorch</li><li>Deformable attention</li><li>Multi-scale fusion</li><li>COCO metrics</li></ul></article>
+    <article class="proj"><span class="tag">ui_gen 0.92</span>
+      <h3>AI Builder: no-code AI app generator</h3>
+      <p class="meta">AI Lead and Backend Developer · 06/2025 – 10/2025</p>
+      <p>A platform that generates mobile UI with RAG and Claude, cutting layout creation from 4 hours to under 30 seconds. ChromaDB with Qwen-Embedding matches UI components with 90%+ accuracy, served by an asynchronous FastAPI backend with AES encryption, deployed on an Ubuntu VPS behind Nginx.</p>
+      <ul class="chips"><li>FastAPI</li><li>ChromaDB</li><li>Claude API</li><li>AWS</li></ul></article>
+    <article class="proj"><span class="tag">leaf 0.95</span>
+      <h3>Coffee leaf disease detection</h3>
+      <p class="meta">Computer Vision Researcher · 02/2025 – 05/2025</p>
+      <p>A ResNet50 transfer-learning pipeline with augmentation, learning-rate scheduling and early stopping that reaches 95% accuracy and beats an AlexNet baseline. Tuned for low-latency mobile and edge use in agriculture.</p>
+      <ul class="chips"><li>TensorFlow/Keras</li><li>ResNet50</li><li>Transfer learning</li></ul></article>
+    <article class="proj"><span class="tag">retina 0.93</span>
+      <h3>Retinal image analysis for diabetic eye disease</h3>
+      <p class="meta">Computer Vision Researcher · 09/2024 – 01/2025</p>
+      <p>ResNet50 and U-Net models for retinal disease classification and lesion segmentation, with a medical imaging pipeline of normalization, scaling and heavy augmentation. Validated with sensitivity, specificity, AUC-ROC and F1-score.</p>
+      <ul class="chips"><li>U-Net</li><li>ResNet50</li><li>OpenCV</li><li>AUC-ROC</li></ul></article>
+  </div>
+</section>
+
+<section id="stack" aria-labelledby="h-stack">
+  <h2 id="h-stack">Tech stack</h2>
+  <div class="stack">
+    <div><h3>Languages and data</h3><ul class="chips"><li>Python</li><li>C/C++</li><li>SQL</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li><li>Plotly</li><li>ggplot2</li></ul></div>
+    <div><h3>Machine learning and vision</h3><ul class="chips"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Scikit-learn</li><li>XGBoost</li><li>LightGBM</li><li>OpenCV</li></ul></div>
+    <div><h3>Agents and LLMs</h3><ul class="chips"><li>LangChain</li><li>LangGraph</li><li>RAG</li><li>ChromaDB</li><li>Claude API</li><li>MCP</li></ul></div>
+    <div><h3>Backend and deployment</h3><ul class="chips"><li>FastAPI</li><li>Laravel</li><li>Node.js</li><li>Redis</li><li>Nginx</li><li>AWS</li><li>DigitalOcean</li></ul></div>
+  </div>
+</section>
+</div>
+
+<footer id="contact"><div class="wrap">
+  <h2>Let’s connect</h2>
+  <p>Have an AI project in mind? Send me a message and let’s talk.</p>
+  <p><a class="btn main" href="mailto:duchanhno3@gmail.com">Send a message</a></p>
+  <p><a href="https://github.com/duchanhit" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/duchanh-it/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:duchanhno3@gmail.com">duchanhno3@gmail.com</a></p>
+  <p class="small">© 2026 Hoang Duc Hanh. Engineering the future with AI.</p>
+</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/background.js"></script>
+</body>
+</html>
